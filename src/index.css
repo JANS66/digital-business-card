@@ -13,9 +13,22 @@ body {
     align-items: center;
     min-height: 100svh;
     touch-action: manipulation;
+    border: 2px solid red;
+    width: 100%;
+    height: 100%;
+}
+
+#root {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid purple;
 }
 
 .business-card {
+    border: 2px solid orange;
     background-color: #1e1e1e;
     border-radius: 15px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.6);
